@@ -1,6 +1,3 @@
-
-
-Portfolio · HTML
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -148,6 +145,21 @@ Portfolio · HTML
     .stat-card{background:var(--white);border:2px solid var(--black);border-radius:20px;padding:1.5rem;text-align:center;box-shadow:5px 5px 0px 0px rgba(0,0,0,1)}
     .stat-num{font-size:2rem;font-weight:900;color:var(--blue)}
     .stat-label{font-weight:700;font-size:.75rem;margin-top:.2rem}
+    .stat-img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--black);margin:0 auto .7rem;display:block;box-shadow:2px 2px 0px 0px rgba(0,0,0,1)}
+
+    /* EXPERIENCE & DOCUMENTATION */
+    .doc-entry{background:var(--white);border:2px solid var(--black);border-radius:24px;padding:2rem;box-shadow:6px 6px 0px 0px rgba(0,0,0,1);margin-bottom:2.5rem}
+    .doc-entry:last-child{margin-bottom:0}
+    .doc-head{margin-bottom:.9rem}
+    .doc-date{display:inline-block;background:#EFF6FF;color:var(--blue);border:2px solid var(--blue);padding:.25rem .8rem;border-radius:99px;font-size:.72rem;font-weight:700;margin-bottom:.6rem}
+    .doc-title{font-size:1.2rem;font-weight:800;margin-bottom:.25rem}
+    .doc-role{color:var(--pink);font-weight:700;font-size:.85rem}
+    .doc-desc{color:var(--zinc-600);font-size:.9rem;line-height:1.7;margin:.9rem 0 1.3rem}
+    .doc-photos{display:flex;flex-wrap:wrap;gap:.9rem}
+    .doc-photo{width:calc(20% - .72rem);aspect-ratio:4/3;border-radius:14px;overflow:hidden;border:2px solid var(--black);box-shadow:3px 3px 0px 0px rgba(0,0,0,1);flex-shrink:0}
+    .doc-photo img{width:100%;height:100%;object-fit:cover;display:block}
+    @media(max-width:900px){.doc-photo{width:calc(33.333% - .6rem)}}
+    @media(max-width:600px){.doc-photo{width:calc(50% - .45rem)}}
  
     /* SECTIONS */
     section{padding:5rem 1.5rem;position:relative}
@@ -640,13 +652,11 @@ Portfolio · HTML
   <!-- STATS -->
   <section id="stats">
     <div class="stats-grid">
-      <div class="stat-card"><div class="stat-num">3+</div><div class="stat-label">Years of Coding</div></div>
-      <div class="stat-card"><div class="stat-num" style="color:var(--pink)">6+</div><div class="stat-label">Projects Completed</div></div>
-      <div class="stat-card"><div class="stat-num">6mo</div><div class="stat-label">Internship Experience</div></div>
-      <div class="stat-card"><div class="stat-num" style="color:var(--pink)">🏅</div><div class="stat-label">Best Graduate SMK</div></div>
+      <div class="stat-card"><img class="stat-img" src="internship1.jpg" alt="Internship Experience" onerror="this.src='https://placehold.co/100x100/EFF6FF/2563EB?text=6mo'"><div class="stat-num">6mo</div><div class="stat-label">Internship Experience</div></div>
+      <div class="stat-card"><img class="stat-img" src="BestGraduated.jpeg" alt="Best Graduate SMK" onerror="this.src='https://placehold.co/100x100/FDF2F8/EC4899?text=🏅'"><div class="stat-num" style="color:var(--pink)">🏅</div><div class="stat-label">Best Graduate SMK</div></div>
     </div>
   </section>
- 
+  
   <!-- TOOLS -->
   <section id="tools" style="background:var(--zinc-50);border-top:2px solid var(--black);border-bottom:2px solid var(--black)">
     <div class="container">
@@ -713,19 +723,7 @@ Portfolio · HTML
  
       <!-- WEB PANE -->
       <div class="proj-pane active" id="pane-web">
-        <div class="proj-card">
-          <div class="proj-thumb">
-            <img src="skydc2.png" alt="SkyDC" class="thumb-img">
-          </div>
-          <div class="proj-body">
-            <h3 class="proj-title">SkyDC – Drone Delivery Dashboard</h3>
-            <div class="proj-desc-wrap" id="desc-web-1" onclick="openDescModal('SkyDC – Drone Delivery Dashboard','desc-web-1')">
-              <p class="proj-desc">A customer-facing web application for SkyDC where customers can browse and order products fulfilled through drone delivery.</p>
-              <span class="read-more-tag">Baca selengkapnya →</span>
-            </div>
-            <button onclick="openViewer('https://annisasaskia.github.io/skyDC_dashboard/customer-order-en.html', 'SkyDC – Drone Delivery Dashboard')" class="proj-btn"><i class="fas fa-external-link-alt"></i> Live Demo</button>
-          </div>
-        </div>
+        
         <div class="proj-card">
           <div class="proj-thumb">
             <img src="adastudy.png" alt="ADA Study" class="thumb-img">
@@ -774,7 +772,7 @@ Portfolio · HTML
             <span class="read-more-tag">Baca selengkapnya →</span>
           </div>
           <!-- MEMBUKA PDF DI DALAM VIEWER -->
-          <button onclick="openViewer('epicor final project.pdf', 'Supply Chain - Sales Order, Procurement, Production')" class="proj-btn" style="background:var(--blue)">
+          <button onclick="openViewer('Epicor Final Project Elang Jawa Group_compressed.pdf', 'Supply Chain - Sales Order, Procurement, Production')" class="proj-btn" style="background:var(--blue)">
             <i class="fas fa-file-pdf"></i> View Case Study PDF
           </button>
         </div>
@@ -833,6 +831,53 @@ Portfolio · HTML
     </div>
   </section>
  
+  <!-- EXPERIENCE & DOCUMENTATION -->
+  <section id="documentation">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">Documentation</span>
+        <h2 class="sec-title">Experience & Documentation</h2>
+      </div>
+
+      <div class="doc-entry">
+        <div class="doc-head">
+          <span class="doc-date">May 2025 – Jul 2025</span>
+          <h3 class="doc-title">Secretary</h3>
+          <p class="doc-role">Rajut Asa Indonesia</p>
+        </div>
+        <p class="doc-desc">PELITA SENJA - DEMENSIA</p>
+        <p class="doc-desc">Rajut Asa in Celebration of 'National Elderly Day' at Panti Werdha Yayasan Hajjah Hasmah Noor. We gather to share joy with our senior citizens through brain gymnastics, memory games, storytelling sessions, and free health check-ups alongside doctors from Universitas Pembangunan Nasional 'Veteran' Jakarta and dedicated volunteers. Let's be fully present, listen with open hearts, and be the best support system for those battling dementia. Every moment together is a precious memory worth celebrating! </p>
+        <div class="doc-photos">
+          <div class="doc-photo"><img src="RajutAsa-1.JPG" alt="Dokumentasi magang 1" onerror="this.src='https://placehold.co/400x300/F4F4F5/27272A?text=Foto+1'"></div>
+          <div class="doc-photo"><img src="RajutAsa-2.JPG" alt="Dokumentasi magang 2" onerror="this.src='https://placehold.co/400x300/F4F4F5/27272A?text=Foto+2'"></div>
+          <div class="doc-photo"><img src="RajutAsa-3.JPG" alt="Dokumentasi magang 3" onerror="this.src='https://placehold.co/400x300/F4F4F5/27272A?text=Foto+3'"></div>
+          <div class="doc-photo"><img src="RajutAsa-4.JPG" alt="Dokumentasi magang 4" onerror="this.src='https://placehold.co/400x300/F4F4F5/27272A?text=Foto+4'"></div>
+          <div class="doc-photo"><img src="RajutAsa-5.JPG" alt="Dokumentasi magang 5" onerror="this.src='https://placehold.co/400x300/F4F4F5/27272A?text=Foto+5'"></div>
+        </div>
+      </div>
+
+      <div class="doc-entry">
+        <div class="doc-head">
+          <span class="doc-date">March 2025 – Jul 2025</span>
+          <h3 class="doc-title">Event Organizer</h3>
+          <p class="doc-role">Pemuda Indpirasi Rakyat Community</p>
+        </div>
+        <p class="doc-desc">SAMUDRA ILMU: MEMBANGUN HARAPAN DARI PESISIR</p>
+        <p class="doc-desc">Through the Samudra Ilmu program, PIR board members and volunteers had the opportunity to directly share joy and knowledge with the children of coastal Muara Gembong Village. This collaborative learning activity was packed with fun and interactive experiences, ranging from planting green beans in plastic cups and simple volcanic eruption science experiments to sharpening creativity through statue painting. May every smile and burst of enthusiasm from the children in Muara Gembong serve as the beginning of an ongoing journey to spark hope and a passion for learning from the coastline. </p>
+        <div class="doc-photos">
+          <div class="doc-photo"><img src="PIR-1.png" alt="Dokumentasi magang 1" onerror="this.src='https://placehold.co/400x300/F4F4F5/27272A?text=Foto+1'"></div>
+          <div class="doc-photo"><img src="PIR-2.png" alt="Dokumentasi magang 2" onerror="this.src='https://placehold.co/400x300/F4F4F5/27272A?text=Foto+2'"></div>
+          <div class="doc-photo"><img src="PIR-3.png" alt="Dokumentasi magang 3" onerror="this.src='https://placehold.co/400x300/F4F4F5/27272A?text=Foto+3'"></div>
+          <div class="doc-photo"><img src="PIR-4.png" alt="Dokumentasi magang 4" onerror="this.src='https://placehold.co/400x300/F4F4F5/27272A?text=Foto+4'"></div>
+          <div class="doc-photo"><img src="PIR-5.png" alt="Dokumentasi magang 5" onerror="this.src='https://placehold.co/400x300/F4F4F5/27272A?text=Foto+5'"></div>
+          <div class="doc-photo"><img src="PIR-6.png" alt="Dokumentasi magang 5" onerror="this.src='https://placehold.co/400x300/F4F4F5/27272A?text=Foto+5'"></div>
+          <div class="doc-photo"><img src="PIR-7.png" alt="Dokumentasi magang 5" onerror="this.src='https://placehold.co/400x300/F4F4F5/27272A?text=Foto+5'"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
   <!-- CONTACT -->
   <section id="contact">
     <div class="container">
@@ -1002,10 +1047,3 @@ Portfolio · HTML
   </script>
 </body>
 </html>
- 
-
-
-
-
-
-
